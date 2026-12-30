@@ -24,6 +24,12 @@ teal `#00dcbf` links on a `#121214` new-tab page.
 
 ## Notes
 - Colors only - no background images, nothing to tile or drift.
-- Sits fine on top of Brave's Dark/Darker appearance modes; explicit
-  theme colors win on themed surfaces.
+- **Brave "Darker" mode conflict:** with `brave.darker_mode` enabled,
+  Brave's postprocessing color mixer (`brave_color_mixer.cc`,
+  `ApplyDarknessFromColor`) overrides the theme on chrome surfaces:
+  toolbar/frame lightness is crushed to near-black, the omnibox is
+  forced to pure black and toolbar icons to gray. Only the tab strip
+  and the new-tab page keep theme colors. The two are mutually
+  exclusive — turn Darker off (`brave://settings/appearance`) for the
+  full theme, or keep it for the partial look. (Plain Dark is fine.)
 - Tweak any RGB triple in `manifest.json`, then reload the extension.
