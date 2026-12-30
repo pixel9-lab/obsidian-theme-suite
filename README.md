@@ -57,8 +57,10 @@ the skin repaints CLI/TUI/Desktop surfaces.
   reverting customizations.
 - `aurorae/Obsidian/`: window decoration forked from Monochrome
   (GPLv3, attribution chain preserved in `AUTHORS`). The active
-  titlebar carries a `#10AB82` hairline along its top edge; inactive
-  windows keep the original white bevel as an active/inactive cue.
+  titlebar carries a `#10AB82` hairline along its top edge (opacity
+  `.95`, boosted from `.45` Dec 2026 for a stronger focus cue);
+  inactive windows keep the original white bevel as an active/inactive
+  cue.
   Enable via System Settings → Window Management → Window
   Decorations, or set `theme=__aurorae__svg__Obsidian` under
   `[org.kde.kdecoration2]` in `~/.config/kwinrc` (applies live with a
@@ -79,6 +81,14 @@ the skin repaints CLI/TUI/Desktop surfaces.
   (`plasma-apply-lookandfeel -a Obsidian`): run headless, the tool
   silently degrades — it drops the `[Theme]`/decoration sections and
   re-derives palette values instead of loading the scheme verbatim.
+- `icons/Gruvbox-Plus-Dark/`: the icon theme in active use
+  (`[Icons] Theme=Gruvbox-Plus-Dark` in `kdeglobals`). Unmodified
+  third-party set — Gruvbox Plus by Sylwia Ptasinska (GPLv3), based on
+  Suru by Sam Hewitt; upstream
+  <https://github.com/SylEleuth/gruvbox-plus-icon-pack>. Bundled as a
+  working backup with attribution (index.theme) and LICENSE preserved.
+  The compiled `icon-theme.cache` is excluded (GTK regenerates it).
+  Install to `~/.local/share/icons/`.
 
 ## Attribution
 
@@ -88,5 +98,8 @@ Nibaldo González); its SPDX headers are preserved.
 `kde/look-and-feel/Obsidian/` are derived from Monochrome by Patrik
 Wyde (GPLv3); the aurorae decoration is itself derived from
 materia-kde by Alexey Varfolomeev. AUTHORS and LICENSE are preserved
-with the Obsidian modification noted. The remaining files are
-original work from this suite.
+with the Obsidian modification noted. `kde/icons/Gruvbox-Plus-Dark/` is
+an unmodified redistribution of Gruvbox Plus by Sylwia Ptasinska
+(GPLv3, upstream SylEleuth/gruvbox-plus-icon-pack), attribution and
+LICENSE preserved. The remaining files are original work from this
+suite.
