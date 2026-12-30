@@ -49,7 +49,8 @@ the skin repaints CLI/TUI/Desktop surfaces.
 - `Obsidian.colors`: a KColorScheme snapshot of the live desktop
   palette — selection and button-alternate backgrounds `#10AB82`,
   focus/link/hover `#00DCBF`, on-accent link `#3CFFDF`, with the
-  Complementary palette unified to the same signals. Select it under
+  Complementary palette unified to the same signals, and a `#10AB82`-
+  blended window-chrome tint (`25,79,66`) on toolbar strips. Select it under
   System Settings → Colors; because the scheme file now matches the
   live `kdeglobals` values, re-selecting it is idempotent instead of
   reverting customizations.
