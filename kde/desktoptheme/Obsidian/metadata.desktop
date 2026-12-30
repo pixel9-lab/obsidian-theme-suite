@@ -1,0 +1,18 @@
+[ContrastEffect]
+enabled=false
+contrast=0.2
+intensity=0.4
+saturation=1.7
+
+[Desktop Entry]
+Name=Obsidian
+X-KDE-PluginInfo-Author=pixel9-lab (fork of Monochrome by Patrik Wyde)
+X-KDE-PluginInfo-Category=Plasma Theme
+X-KDE-PluginInfo-Depends=plasmashell
+X-KDE-PluginInfo-Email=patrik@wyde.se
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-PluginInfo-License=GPLv3
+X-KDE-PluginInfo-Name=Obsidian
+X-KDE-PluginInfo-Version=0.7
+X-KDE-PluginInfo-Website=https://github.com/pixel9-lab/obsidian-theme-suite
+X-Plasma-API=5.0

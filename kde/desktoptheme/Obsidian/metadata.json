@@ -1,0 +1,27 @@
+{
+    "KPackageStructure": "Plasma/Theme",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "patrik@wyde.se",
+                "Name": "Patrik Wyde"
+            },
+            {
+                "Name": "Adrian (pixel9-lab)",
+                "Comment": "Obsidian fork: glass panel + teal identity"
+            }
+        ],
+        "Category": "Plasma Theme",
+        "ServiceTypes": [
+            "Plasma/Theme"
+        ],
+        "EnabledByDefault": true,
+        "Name": "Obsidian",
+        "Description": "Obsidian - dark theme with teal accents and a frosted-glass panel. Fork of Monochrome by Patrik Wyde.",
+        "Id": "Obsidian",
+        "Version": "0.7",
+        "License": "GPLv3",
+        "X-KPackage-Dependencies": [
+        ]
+    }
+}

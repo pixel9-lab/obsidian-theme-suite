@@ -1,0 +1,8 @@
+Obsidian - a KDE Plasma look-and-feel
+-------------------------------------
+Fork of the Monochrome look-and-feel by Patrik Wyde <patrik@wyde.se> (GPLv3).
+Obsidian adds: frosted-glass panel (desktop theme panel opacity lowered), the
+teal (#10AB82 / #00DCBF) accent identity, and teal titlebar hairlines.
+
+Maintained by: Adrian (pixel9-lab) <https://github.com/pixel9-lab/obsidian-theme-suite>
+Original Monochrome: https://gitlab.com/pwyde/monochrome-kde

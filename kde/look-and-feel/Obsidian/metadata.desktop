@@ -1,0 +1,20 @@
+[Desktop Entry]
+Comment=Dark obsidian identity: frosted-glass panel, teal accents and window-border hairlines. Fork of Monochrome by Patrik Wyde.
+
+Encoding=UTF-8
+Keywords=Desktop;Workspace;Appearance;Look and Feel;
+
+Name=Obsidian
+
+Type=Service
+
+X-KDE-ServiceTypes=Plasma/LookAndFeel
+X-KDE-ParentApp=
+X-KDE-PluginInfo-Author=pixel9-lab (fork of Monochrome by Patrik Wyde)
+X-KDE-PluginInfo-Category=
+X-KDE-PluginInfo-License=GPLv3
+X-KDE-PluginInfo-Name=com.github.pixel9-lab.obsidian
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Website=https://github.com/pixel9-lab/obsidian-theme-suite
+X-KDE-fallbackPackage=org.kde.breeze.desktop
+X-Plasma-MainScript=defaults

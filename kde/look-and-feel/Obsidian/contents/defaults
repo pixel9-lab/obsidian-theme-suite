@@ -1,0 +1,16 @@
+[kdeglobals][KDE]
+widgetStyle=Breeze
+
+[kdeglobals][General]
+ColorScheme=Obsidian
+
+[kdeglobals][Icons]
+Theme=Gruvbox-Plus-Dark
+
+[plasmarc][Theme]
+name=Obsidian
+
+[kwinrc][org.kde.kdecoration2]
+BorderSize=Normal
+library=org.kde.kwin.aurorae.v2
+theme=__aurorae__svg__Obsidian

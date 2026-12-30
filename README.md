@@ -14,6 +14,8 @@ and agent skin.
 | obsidian | Hermes | `hermes/obsidian.yaml` | `~/.hermes/skins/` |
 | obsidian | KDE color scheme | `kde/Obsidian.colors` | `~/.local/share/color-schemes/` |
 | obsidian | KDE window decoration | `kde/aurorae/Obsidian/` | `~/.local/share/aurorae/themes/` |
+| obsidian | KDE desktop theme (frosted-glass panel) | `kde/desktoptheme/Obsidian/` | `~/.local/share/plasma/desktoptheme/` |
+| obsidian | KDE look-and-feel | `kde/look-and-feel/Obsidian/` | `~/.local/share/plasma/look-and-feel/` |
 
 ## Per-app notes
 
@@ -44,7 +46,7 @@ and indentation lines.
 **Hermes** — set `display.skin: obsidian` in the Hermes config;
 the skin repaints CLI/TUI/Desktop surfaces.
 
-**KDE** — two pieces:
+**KDE** — four pieces:
 
 - `Obsidian.colors`: a KColorScheme snapshot of the live desktop
   palette — selection and button-alternate backgrounds `#10AB82`,
@@ -61,12 +63,30 @@ the skin repaints CLI/TUI/Desktop surfaces.
   Decorations, or set `theme=__aurorae__svg__Obsidian` under
   `[org.kde.kdecoration2]` in `~/.config/kwinrc` (applies live with a
   KWin reconfigure, no re-login needed).
+- `desktoptheme/Obsidian/`: Plasma desktop-theme fork of Monochrome
+  (GPLv3) with the panel SVGs' opacity lowered from 0.9 to 0.6 — the
+  panel turns translucent ("frosted glass"), wallpaper bleeding
+  through while text keeps its contrast. Enable via System Settings →
+  Appearance → Plasma Style, or set `name=Obsidian` under `[Theme]`
+  in `~/.config/plasmarc` and restart plasmashell.
+- `look-and-feel/Obsidian/`: full look-and-feel package forked from
+  Monochrome (GPLv3) — defaults wiring the Obsidian color scheme,
+  Obsidian desktop theme, Obsidian aurorae decoration and Breeze
+  widget style, plus lockscreen, logout, OSD, splash and systemdialog
+  components and preview/splash images. Install to
+  `~/.local/share/plasma/look-and-feel/`, then System Settings →
+  Appearance → Look and Feel. Apply from a graphical session only
+  (`plasma-apply-lookandfeel -a Obsidian`): run headless, the tool
+  silently degrades — it drops the `[Theme]`/decoration sections and
+  re-derives palette values instead of loading the scheme verbatim.
 
 ## Attribution
 
 `kate/ayu-teal.theme` is derived from ayu-dark (MIT — Ike Ku,
 Nibaldo González); its SPDX headers are preserved.
-`kde/aurorae/Obsidian/` is derived from Monochrome by Patrik Wyde
-(GPLv3), itself derived from materia-kde by Alexey Varfolomeev;
-AUTHORS and LICENSE are preserved with the Obsidian modification
-noted. The remaining files are original work from this suite.
+`kde/aurorae/Obsidian/`, `kde/desktoptheme/Obsidian/` and
+`kde/look-and-feel/Obsidian/` are derived from Monochrome by Patrik
+Wyde (GPLv3); the aurorae decoration is itself derived from
+materia-kde by Alexey Varfolomeev. AUTHORS and LICENSE are preserved
+with the Obsidian modification noted. The remaining files are
+original work from this suite.

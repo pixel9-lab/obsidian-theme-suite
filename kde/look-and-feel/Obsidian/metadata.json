@@ -1,0 +1,26 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "patrik@wyde.se",
+                "Name": "Patrik Wyde"
+            },
+            {
+                "Comment": "Obsidian fork: frosted-glass panel, teal accents",
+                "Name": "Adrian (pixel9-lab)"
+            }
+        ],
+        "Category": "Plasma Look And Feel",
+        "ServiceTypes": [
+            "Plasma/LookAndFeel"
+        ],
+        "EnabledByDefault": false,
+        "Name": "Obsidian",
+        "Description": "Dark obsidian identity: frosted-glass panel, teal accents and window-border hairlines. Fork of Monochrome by Patrik Wyde.",
+        "Id": "Obsidian",
+        "Version": "1.0",
+        "License": "GPLv3",
+        "Website": "https://github.com/pixel9-lab/obsidian-theme-suite"
+    }
+}
