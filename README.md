@@ -89,6 +89,13 @@ the skin repaints CLI/TUI/Desktop surfaces.
   working backup with attribution (index.theme) and LICENSE preserved.
   The compiled `icon-theme.cache` is excluded (GTK regenerates it).
   Install to `~/.local/share/icons/`.
+- `brave/Obsidian/`: browser theme pack (MV3 extension) for Brave /
+  Chrome / Chromium - the same identity in the browser: `#1e1e20`
+  toolbar, `#26262a` active tab, `#10ab82` tab text and toolbar
+  icons, `#00dcbf` links on a `#121214` new-tab page. Colors only,
+  no images. Install: `brave://extensions` -> Developer mode ->
+  **Load unpacked** -> select the folder (keep the folder around;
+  unpacked themes load from their path).
 
 ## Attribution
 

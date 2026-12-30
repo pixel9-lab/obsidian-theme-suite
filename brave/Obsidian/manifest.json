@@ -1,0 +1,159 @@
+{
+  "manifest_version": 3,
+  "name": "Obsidian",
+  "version": "1.0.0",
+  "description": "Obsidian dark identity with teal accent (#10ab82 / #00dcbf) for Brave/Chromium - part of the Obsidian theme suite",
+  "homepage_url": "https://github.com/pixel9-lab/obsidian-theme-suite",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [
+        23,
+        23,
+        26
+      ],
+      "frame_inactive": [
+        23,
+        23,
+        26
+      ],
+      "frame_incognito": [
+        26,
+        26,
+        30
+      ],
+      "frame_incognito_inactive": [
+        23,
+        23,
+        26
+      ],
+      "toolbar": [
+        30,
+        30,
+        32
+      ],
+      "toolbar_text": [
+        232,
+        232,
+        234
+      ],
+      "toolbar_button_icon": [
+        16,
+        171,
+        130
+      ],
+      "tab_text": [
+        16,
+        171,
+        130
+      ],
+      "tab_background_text": [
+        150,
+        150,
+        156
+      ],
+      "tab_background_text_inactive": [
+        110,
+        110,
+        116
+      ],
+      "tab_background_text_incognito": [
+        150,
+        150,
+        156
+      ],
+      "tab_background_text_incognito_inactive": [
+        110,
+        110,
+        116
+      ],
+      "background_tab": [
+        38,
+        38,
+        42
+      ],
+      "background_tab_inactive": [
+        23,
+        23,
+        26
+      ],
+      "background_tab_incognito": [
+        30,
+        30,
+        34
+      ],
+      "background_tab_incognito_inactive": [
+        23,
+        23,
+        26
+      ],
+      "bookmark_text": [
+        232,
+        232,
+        234
+      ],
+      "button_background": [
+        38,
+        38,
+        42
+      ],
+      "ntp_background": [
+        18,
+        18,
+        20
+      ],
+      "ntp_text": [
+        232,
+        232,
+        234
+      ],
+      "ntp_link": [
+        0,
+        220,
+        191
+      ],
+      "ntp_header": [
+        16,
+        171,
+        130
+      ],
+      "ntp_section": [
+        26,
+        26,
+        29
+      ],
+      "ntp_section_text": [
+        232,
+        232,
+        234
+      ],
+      "ntp_section_link": [
+        0,
+        220,
+        191
+      ],
+      "ntp_link_underline": [
+        0,
+        220,
+        191
+      ],
+      "control_background": [
+        30,
+        30,
+        32
+      ],
+      "control_buttons": [
+        64,
+        64,
+        68
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center"
+    }
+  }
+}
