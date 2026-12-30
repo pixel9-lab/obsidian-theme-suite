@@ -9,6 +9,7 @@ and agent skin.
 |---|---|---|---|
 | obsidian | WezTerm | `wezterm/obsidian.toml` | `~/.config/wezterm/colors/` |
 | obsidian | btop | `btop/obsidian.theme` | `~/.config/btop/themes/` |
+| btop config | btop | `btop/btop.conf` | `~/.config/btop/btop.conf` |
 | ayu Teal | Kate | `kate/ayu-teal.theme` | `~/.local/share/org.kde.syntax-highlighting/themes/` |
 | obsidian | Hermes | `hermes/obsidian.yaml` | `~/.hermes/skins/` |
 
@@ -28,7 +29,10 @@ Build caveat: wezterm 20240203 exposes `wezterm.color.load_scheme`
 need a `[colors]` wrapper and 8 ansi + 8 brights entries.
 
 **btop** — set `color_theme="obsidian"` in `~/.config/btop/btop.conf`.
-Theme files use the `theme[key]="#hex"` line format.
+Theme files use the `theme[key]="#hex"` line format. The full companion
+config (`btop/btop.conf`, btop 1.4.7) is included: GPU-focused layout
+(cpu/mem/gpu0/net/proc), 1s update interval for watching inference
+spikes, kernel threads filtered, swap rendered in the mem box.
 
 **Kate** — select *ayu Teal* under Settings → Configure Kate →
 Appearance. Adapted from KDE's ayu-dark theme; accent applied to
