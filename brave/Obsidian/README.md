@@ -1,5 +1,7 @@
 # Obsidian - Brave/Chromium theme
 
+*Created on **Brave Origin** (Chromium 159 base).*
+
 Browser extension of the Obsidian suite: dark `#1e1e20` surfaces, teal
 `#10ab82` accents (active-tab text, toolbar icons, NTP headers) and bright
 teal `#00dcbf` links on a `#121214` new-tab page.
@@ -10,6 +12,8 @@ teal `#00dcbf` links on a `#121214` new-tab page.
 3. Click **Load unpacked** and select this folder
 4. Theme applies immediately. After editing `manifest.json`, hit the
    reload button on the extension card.
+5. If the toolbar/omnibox look crushed to near-black, turn off
+   **Ultra-dark** (`brave://settings/appearance`) — see Notes.
 
 ## Palette
 | Role | Hex | RGB |
@@ -24,12 +28,12 @@ teal `#00dcbf` links on a `#121214` new-tab page.
 
 ## Notes
 - Colors only - no background images, nothing to tile or drift.
-- **Brave "Darker" mode conflict:** with `brave.darker_mode` enabled,
-  Brave's postprocessing color mixer (`brave_color_mixer.cc`,
+- **Brave "Darker" / Ultra-dark mode conflict:** with `brave.darker_mode`
+  enabled, Brave's postprocessing color mixer (`brave_color_mixer.cc`,
   `ApplyDarknessFromColor`) overrides the theme on chrome surfaces:
   toolbar/frame lightness is crushed to near-black, the omnibox is
   forced to pure black and toolbar icons to gray. Only the tab strip
   and the new-tab page keep theme colors. The two are mutually
-  exclusive — turn Darker off (`brave://settings/appearance`) for the
+  exclusive — turn Ultra-dark off (`brave://settings/appearance`) for the
   full theme, or keep it for the partial look. (Plain Dark is fine.)
 - Tweak any RGB triple in `manifest.json`, then reload the extension.
