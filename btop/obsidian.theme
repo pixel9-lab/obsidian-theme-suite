@@ -1,0 +1,90 @@
+#Obsidian theme for btop
+#Accent #10ab82 — matches the Kate/KDE/Hermes Obsidian suite
+#Dark teal-green palette, amber upload contrast, green→amber→red temp gradient
+
+# Main background (near-black, faint green tint)
+theme[main_bg]="#101413"
+
+# Main text color
+theme[main_fg]="#c9d1cd"
+
+# Title color for boxes — the accent
+theme[title]="#10ab82"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#10ab82"
+
+# Selected item in process list
+theme[selected_bg]="#0e5c46"
+theme[selected_fg]="#e6fff5"
+
+# Followed process highlight
+theme[followed_bg]="#0e5c46"
+theme[followed_fg]="#e6fff5"
+
+# Paused-process banner
+theme[proc_pause_bg]="#6b4f1d"
+
+# Inactive/disabled text
+theme[inactive_fg]="#55605b"
+
+# Divider lines
+theme[div_line]="#243029"
+
+# Process box misc (mini graphs, status text)
+theme[proc_misc]="#10ab82"
+theme[proc_banner_bg]="#0e5c46"
+theme[proc_banner_fg]="#e6fff5"
+theme[proc_follow_bg]="#0e5c46"
+
+# Box outlines — dimmed accent
+theme[cpu_box]="#157f61"
+theme[mem_box]="#157f61"
+theme[net_box]="#157f61"
+theme[proc_box]="#157f61"
+
+# Meter/graph backgrounds
+theme[meter_bg]="#1c2420"
+theme[graph_text]="#e6fff5"
+
+# Process list gradient
+theme[process_start]="#0e6b50"
+theme[process_mid]="#10ab82"
+theme[process_end]="#57e6b8"
+
+# CPU graph — accent gradient
+theme[cpu_start]="#0b5c44"
+theme[cpu_mid]="#10ab82"
+theme[cpu_end]="#57e6b8"
+
+# Temperature — green to amber to red
+theme[temp_start]="#10ab82"
+theme[temp_mid]="#e9c46a"
+theme[temp_end]="#e76f51"
+
+# Download — teal
+theme[download_start]="#0e6b50"
+theme[download_mid]="#10ab82"
+theme[download_end]="#3ee6b0"
+
+# Upload — warm amber (contrast against teal download)
+theme[upload_start]="#8a5a2b"
+theme[upload_mid]="#c98a3e"
+theme[upload_end]="#e9c46a"
+
+# Memory graphs — monotonic muted progressions per segment.
+# (free/cached/available _mid/_end were missing before 2026-12-30: btop silently
+# fell back to bright upstream defaults, leaking into the CPU-watts text and GPU
+# power meter, which are colored by the "cached" gradient.)
+theme[used_start]="#0e6b50"
+theme[used_mid]="#10ab82"
+theme[used_end]="#3ee6b0"
+theme[free_start]="#41544a"
+theme[free_mid]="#567263"
+theme[free_end]="#6f8d7d"
+theme[cached_start]="#3d6b7d"
+theme[cached_mid]="#5489a0"
+theme[cached_end]="#6ba5bd"
+theme[available_start]="#6fae97"
+theme[available_mid]="#85c1aa"
+theme[available_end]="#9bd4bf"

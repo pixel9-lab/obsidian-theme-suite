@@ -1,0 +1,39 @@
+# Obsidian — WezTerm color scheme
+# Suite palette shared with Kate / KDE / btop / Hermes skin:
+#   ink-navy base #060a0f, spring-green accent #10ab82, muted semantics.
+# Provenance: Hermes skin obsidian.yaml (Dec 2026) + btop obsidian.theme.
+# Format for wezterm 20240203 build: [colors] wrapper, 8 ansi + 8 brights,
+# load via wezterm.color.load_scheme().
+
+[colors]
+foreground = "#c0ccd8"        # body text (skin ui_text)
+background = "#060a0f"        # ink navy (skin background)
+cursor_bg = "#10ab82"         # accent
+cursor_border = "#10ab82"
+cursor_fg = "#060a0f"
+selection_bg = "#1e3048"      # skin selection_bg
+selection_fg = "#d4e2ef"      # skin primary text
+split = "#157f61"             # btop box outline (dimmed accent)
+scrollbar_thumb = "#162030"   # skin ui_border
+compose_cursor = "#c89a30"    # skin warn amber
+
+ansi = [
+  "#0c1219",  # 0 black    — status-bar bg
+  "#cc5555",  # 1 red      — skin error
+  "#10ab82",  # 2 green    — accent
+  "#c89a30",  # 3 yellow   — skin warn
+  "#7aa7d4",  # 4 blue     — skin keyword / shell dollar
+  "#8b7cb8",  # 5 magenta  — derived muted violet (suite has no purple)
+  "#5489a0",  # 6 cyan     — btop cached_mid teal
+  "#93a5b5",  # 7 white    — skin ui_label
+]
+brights = [
+  "#64798a",  # 8  bright black — skin dim
+  "#e07070",  # 9  bright red   — skin diff_removed_word
+  "#57e6b8",  # 10 bright green — btop gradient end
+  "#e9c46a",  # 11 bright yellow— btop temp_mid
+  "#a3c6ea",  # 12 bright blue  — derived lighter keyword
+  "#b3a6d9",  # 13 bright magenta — derived lighter violet
+  "#6ba5bd",  # 14 bright cyan  — btop cached_end
+  "#d4e2ef",  # 15 bright white — skin primary text
+]

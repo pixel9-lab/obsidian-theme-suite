@@ -1,0 +1,106 @@
+# Obsidian — deep ink navy with quiet cyan.
+# Timeless dark reading theme: low-glare base, high-legibility text,
+# muted signals. Palette derived from the dark-intel report style.
+
+name: obsidian
+description: Deep ink navy, spring-green accent — a timeless dark reading theme
+
+colors:
+  # Base surface — deep ink navy, near-black but never pure black.
+  background: "#060a0f"
+
+  # Brand accent — spring green, ~6.8:1 contrast on background.
+  ui_accent: "#10ab82"
+  banner_accent: "#10ab82"
+
+  # Text hierarchy — cool blue-greys, readable without glare.
+  banner_title: "#d4e2ef"   # headings / primary
+  ui_primary: "#d4e2ef"
+  banner_text: "#c0ccd8"    # body foreground
+  ui_text: "#c0ccd8"
+  ui_label: "#93a5b5"
+  banner_dim: "#64798a"     # muted / secondary
+  ui_thinking: "#64798a"
+  ui_border: "#162030"
+  banner_border: "#162030"
+
+  # Tool marker — the ● / spinner, quiet cyan.
+  ui_tool: "#10ab82"
+
+  # Semantic status — muted, recognisable.
+  ui_ok: "#8fa05a"  # olive — separated from the spring-green accent
+  ui_warn: "#c89a30"
+  ui_error: "#cc5555"
+
+  # CLI / TUI chrome.
+  prompt: "#10ab82"
+  input_rule: "#10ab82"
+  response_border: "#1e3048"
+  status_bar_bg: "#0c1219"
+  status_bar_text: "#a8b8c8"
+  status_bar_strong: "#10ab82"
+  status_bar_dim: "#64798a"
+  status_bar_good: "#8fa05a"
+  status_bar_warn: "#c89a30"
+  status_bar_bad: "#cc5555"
+  status_bar_critical: "#cc5555"
+  session_label: "#10ab82"
+  session_border: "#162030"
+  shell_dollar: "#7aa7d4"
+  voice_status_bg: "#0c1219"
+
+  # Chrome refinements — selection and completion menu in the ink-navy family.
+  selection_bg: "#1e3048"
+  completion_menu_bg: "#0c1219"
+  completion_menu_current_bg: "#1e3048"
+  completion_menu_meta_bg: "#0a0f16"
+  completion_menu_meta_current_bg: "#162030"
+
+  # Diffs — subdued green/red, brighter at word level.
+  diff_added: "#3d9968"
+  diff_removed: "#cc5555"
+  diff_added_word: "#5cc48c"
+  diff_removed_word: "#e07070"
+
+  # Syntax — muted, easy on the eyes.
+  syntax_string: "#8fbca4"
+  syntax_number: "#c89a30"
+  syntax_keyword: "#7aa7d4"
+  syntax_comment: "#5c7182"
+
+branding:
+  agent_name: Hermes Agent
+  prompt_symbol: "❯"
+  help_header: "Commands"
+  welcome: "Hermes Agent ready. Type a message, or /help for commands."
+  goodbye: "Goodbye."
+  response_label: " ❯ Hermes "
+
+tool_prefix: "┊"
+
+# Launch banner art — same glyphs as the built-in, recolored to the theme.
+# Logo: accent cyan fading to deep steel. Hero caduceus: quiet cyan/slate emblem.
+banner_logo: |-
+  [bold #10ab82]██╗  ██╗███████╗██████╗ ███╗   ███╗███████╗███████╗       █████╗  ██████╗ ███████╗███╗   ██╗████████╗[/]
+  [bold #10ab82]██║  ██║██╔════╝██╔══██╗████╗ ████║██╔════╝██╔════╝      ██╔══██╗██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝[/]
+  [#10ab82]███████║█████╗  ██████╔╝██╔████╔██║█████╗  ███████╗█████╗███████║██║  ███╗█████╗  ██╔██╗ ██║   ██║[/]
+  [#10ab82]██╔══██║██╔══╝  ██╔══██╗██║╚██╔╝██║██╔══╝  ╚════██║╚════╝██╔══██║██║   ██║██╔══╝  ██║╚██╗██║   ██║[/]
+  [#0d7a5e]██║  ██║███████╗██║  ██║██║ ╚═╝ ██║███████╗███████║      ██║  ██║╚██████╔╝███████╗██║ ╚████║   ██║[/]
+  [#0d7a5e]╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚══════╝      ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝[/]
+
+banner_hero: |-
+  [#64798a]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⡀⠀⣀⣀⠀⢀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#64798a]⠀⠀⠀⠀⠀⠀⢀⣠⣴⣾⣿⣿⣇⠸⣿⣿⠇⣸⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀[/]
+  [#0d7a5e]⠀⢀⣠⣴⣶⠿⠋⣩⡿⣿⡿⠻⣿⡇⢠⡄⢸⣿⠟⢿⣿⢿⣍⠙⠿⣶⣦⣄⡀⠀[/]
+  [#0d7a5e]⠀⠀⠉⠉⠁⠶⠟⠋⠀⠉⠀⢀⣈⣁⡈⢁⣈⣁⡀⠀⠉⠀⠙⠻⠶⠈⠉⠉⠀⠀[/]
+  [#10ab82]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⡿⠛⢁⡈⠛⢿⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#10ab82]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠿⣿⣦⣤⣈⠁⢠⣴⣿⠿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#0d7a5e]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠻⢿⣿⣦⡉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#0d7a5e]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⢷⣦⣈⠛⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#64798a]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣴⠦⠈⠙⠿⣦⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#64798a]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣿⣤⡈⠁⢤⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#5c7182]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠷⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#5c7182]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⠑⢶⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#5c7182]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠁⢰⡆⠈⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#5c7182]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠈⣡⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
+  [#5c7182]⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[/]
