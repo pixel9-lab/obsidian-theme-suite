@@ -12,6 +12,8 @@ and agent skin.
 | btop config | btop | `btop/btop.conf` | `~/.config/btop/btop.conf` |
 | ayu Teal | Kate | `kate/ayu-teal.theme` | `~/.local/share/org.kde.syntax-highlighting/themes/` |
 | obsidian | Hermes | `hermes/obsidian.yaml` | `~/.hermes/skins/` |
+| obsidian | KDE color scheme | `kde/Obsidian.colors` | `~/.local/share/color-schemes/` |
+| obsidian | KDE window decoration | `kde/aurorae/Obsidian/` | `~/.local/share/aurorae/themes/` |
 
 ## Per-app notes
 
@@ -42,8 +44,29 @@ and indentation lines.
 **Hermes** — set `display.skin: obsidian` in the Hermes config;
 the skin repaints CLI/TUI/Desktop surfaces.
 
+**KDE** — two pieces:
+
+- `Obsidian.colors`: a KColorScheme snapshot of the live desktop
+  palette — selection and button-alternate backgrounds `#10AB82`,
+  focus/link/hover `#00DCBF`, on-accent link `#3CFFDF`, with the
+  Complementary palette unified to the same signals. Select it under
+  System Settings → Colors; because the scheme file now matches the
+  live `kdeglobals` values, re-selecting it is idempotent instead of
+  reverting customizations.
+- `aurorae/Obsidian/`: window decoration forked from Monochrome
+  (GPLv3, attribution chain preserved in `AUTHORS`). The active
+  titlebar carries a `#10AB82` hairline along its top edge; inactive
+  windows keep the original white bevel as an active/inactive cue.
+  Enable via System Settings → Window Management → Window
+  Decorations, or set `theme=__aurorae__svg__Obsidian` under
+  `[org.kde.kdecoration2]` in `~/.config/kwinrc` (applies live with a
+  KWin reconfigure, no re-login needed).
+
 ## Attribution
 
 `kate/ayu-teal.theme` is derived from ayu-dark (MIT — Ike Ku,
-Nibaldo González); its SPDX headers are preserved. The remaining
-files are original work from this suite.
+Nibaldo González); its SPDX headers are preserved.
+`kde/aurorae/Obsidian/` is derived from Monochrome by Patrik Wyde
+(GPLv3), itself derived from materia-kde by Alexey Varfolomeev;
+AUTHORS and LICENSE are preserved with the Obsidian modification
+noted. The remaining files are original work from this suite.
