@@ -34,11 +34,14 @@ Build caveat: wezterm 20240203 exposes `wezterm.color.load_scheme`
 need a `[colors]` wrapper and 8 ansi + 8 brights entries.
 
 The full companion config (`wezterm/wezterm.lua`) is included: the
-Obsidian wiring above plus keybindings — Ctrl+T spawns a tab, Ctrl+R
-sends `clear` (fish binds neither key itself). Build caveat: that
-build has no `wezterm.action.SendText` — indexing an unknown action
-name throws during config eval and silently drops the whole config
-(wezterm falls back to its defaults); use `SendString`/`SendKey`.
+Obsidian wiring above, a blinking block cursor
+(`default_cursor_style = 'BlinkingBlock'`), and keybindings — Ctrl+T
+spawns a tab, Ctrl+R sends `clear` (fish binds neither key itself),
+Ctrl+1..8 jump to tab N and Ctrl+9 to the last tab (plain Ctrl+digit
+is unbound in the default table). Build caveat: that build has no
+`wezterm.action.SendText` — indexing an unknown action name throws
+during config eval and silently drops the whole config (wezterm falls
+back to its defaults); use `SendString`/`SendKey`.
 
 **btop** — set `color_theme="obsidian"` in `~/.config/btop/btop.conf`.
 Theme files use the `theme[key]="#hex"` line format. The full companion
