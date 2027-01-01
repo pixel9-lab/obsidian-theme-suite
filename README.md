@@ -8,6 +8,7 @@ and agent skin.
 | Theme | App | File | Install path |
 |---|---|---|---|
 | obsidian | WezTerm | `wezterm/obsidian.toml` | `~/.config/wezterm/colors/` |
+| wezterm config | WezTerm | `wezterm/wezterm.lua` | `~/.config/wezterm/wezterm.lua` |
 | obsidian | btop | `btop/obsidian.theme` | `~/.config/btop/themes/` |
 | btop config | btop | `btop/btop.conf` | `~/.config/btop/btop.conf` |
 | ayu Teal | Kate | `kate/ayu-teal.theme` | `~/.local/share/org.kde.syntax-highlighting/themes/` |
@@ -31,6 +32,13 @@ config.color_scheme = 'Obsidian'
 Build caveat: wezterm 20240203 exposes `wezterm.color.load_scheme`
 (the newer `load_color_scheme` does not exist there); scheme TOMLs
 need a `[colors]` wrapper and 8 ansi + 8 brights entries.
+
+The full companion config (`wezterm/wezterm.lua`) is included: the
+Obsidian wiring above plus keybindings — Ctrl+T spawns a tab, Ctrl+R
+sends `clear` (fish binds neither key itself). Build caveat: that
+build has no `wezterm.action.SendText` — indexing an unknown action
+name throws during config eval and silently drops the whole config
+(wezterm falls back to its defaults); use `SendString`/`SendKey`.
 
 **btop** — set `color_theme="obsidian"` in `~/.config/btop/btop.conf`.
 Theme files use the `theme[key]="#hex"` line format. The full companion
